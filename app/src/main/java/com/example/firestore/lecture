@@ -1,0 +1,12 @@
+cloud fireStore is a noSQL data bas, unlike SQL database there are no tables or rows
+\instead we store data into documents which are organised into collections, each document contains a set of key value pairs.
+Cloud FireStore is optimised for storing large collections of small documents
+This is a key design principle and performance consideration for Firestore.
+While a document can be up to 1 MiB in size, the system performs best when dealing with many smaller documents rather than a few very large ones.
+This design also facilitates more granular updates and queries.
+Documents can contain subcollection and nested objects
+
+A documenty is a record that contains fields map to values
+Each docuemnnt is identified by a uniqque name
+They are very similar to JSON but not excatly are JSON
+Firestore supports additional data types not native to JSON (like timestamps, geographical points, and direct references to other documents).
